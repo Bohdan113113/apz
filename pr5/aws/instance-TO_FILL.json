@@ -1,0 +1,13 @@
+{
+  "status": "NOT_CREATED",
+  "note": "Заповнити лише після фактичного створення Windows EC2; не публікувати пароль, .pem або ключі.",
+  "name_planned": "apz5-kozlov-windows",
+  "region": "TO_FILL",
+  "instance_id": "TO_FILL",
+  "os": "Windows Server, обрати в AWS",
+  "instance_type": "TO_FILL_AFTER_PRICING_CHECK",
+  "public_ipv4": "TO_FILL",
+  "username": "Administrator",
+  "rdp_source": "My IP (рекомендовано)",
+  "desktop_verified": false
+}
